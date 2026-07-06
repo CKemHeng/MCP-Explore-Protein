@@ -1,0 +1,32 @@
+# Local agent/runtime files
+.agents/
+.claude/
+.codex/
+.codex-runtime/
+.mcp.json
+
+# .NET build outputs
+**/bin/
+**/obj/
+
+# Backend local secrets
+ProteinBlog.Backend/ProteinBlog.Backend/appsettings.json
+ProteinBlog.Backend/ProteinBlog.Backend/appsettings.*.json
+!ProteinBlog.Backend/ProteinBlog.Backend/appsettings.example.json
+
+# Node dependencies and build outputs
+/package-lock.json
+**/node_modules/
+**/.nuxt/
+**/.output/
+**/.nitro/
+**/.cache/
+**/dist/
+
+# Logs and OS/editor files
+*.log
+.DS_Store
+.vs/
+**/.vs/
+.idea/
+.fleet/
